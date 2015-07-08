@@ -44,9 +44,9 @@ The game is not level based. But there are different themes (skins) for the game
 * Add sound effects and background music
 
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* Implement In-App Purchases
+* 
+  * 
 
 ### Week 3 (7/21 - 7/25/2014)
 * Finish and polish rewind implementation
