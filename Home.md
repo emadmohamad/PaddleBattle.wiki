@@ -23,11 +23,11 @@ The game is not level based. But there are different themes (skins) for the game
   * Gameplay
 * Nodes/Sprites
   * Entity (abstract superclass)
+    * Player Container
     * Player
     * Paddle
     * Ball
     * Goal
-    * Player Container
   * WorldObject (abstract superclass)
     * Score
 
@@ -45,6 +45,8 @@ The game is not level based. But there are different themes (skins) for the game
 ### Week 2 (7/14 - 7/18/2014) - _finishing a playable build_
 * Implement In-App Purchases
 * Add a purchasable theme
+* Go through the code/spritebuilder and make it cleaner
+* Make sure all code is commented properly and descriptive
 
 ### Week 3 (7/21 - 7/25/2014)
 * Integrate analytics
@@ -55,16 +57,7 @@ The game is not level based. But there are different themes (skins) for the game
   * Teamplay mode
 
 ### Week 4 (7/28 - 8/1/2014) - _finishing core gameplay_
-* Refine levels -- playtest even more often!!
-* Refine control scheme
 
 ### Week 5 (8/4 - 8/8/2014)
-* Level select scene
-* Determine what other polish is needed
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
-* Work on rewinding particle effects
-* Integrate analytics
-* Screenshots
-* Write game description for App store
-* Play around with Apportable to see if Android release is feasible
