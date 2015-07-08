@@ -1,7 +1,7 @@
 ## Game Design
 ### Objective
 Paddle Battle is a multi-player iPad game. Each player has a side of the screen where he gets to control a paddle. The goal of the game for each player is to protect his goal area from different kinds of balls not to let it pass through. The game ends when 3 players get eliminated then the remaining player wins. 
-/Users/Moody/Downloads/Paddle Battle/floor/floor2.png
+
 ### Gameplay Mechanics
 The game uses fairly simple physics. The players also get to move their paddle by moving their finger on screen.
 
